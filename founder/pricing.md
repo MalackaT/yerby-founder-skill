@@ -1,5 +1,7 @@
 # Pricing: yerby
 
+> **Superseded 2026-12-03:** the CFO figures in this file come from the old model. The founders now set D2C at 50–60 CZK (base 55) and café wholesale at **27–35 (base 31)**, below the 38–40 suggested here. See `cfo.md`: a café can leaves 5.75 at 31 and 1.75 at 27.
+
 All prices in CZK, consumer prices with no VAT on top (yerby is a non-VAT payer). Sources: `pricing-curve.md` (the whole panel), `pricing-buyers.csv` (the 28 panel buyers only), `competitors.md`, and `numbers.json` run through the CFO tool. The panel answers are simulated. They tell you what to test, not what's proven.
 
 ## 1. The price: **59 CZK for a single can**, about 54 CZK per can in packs

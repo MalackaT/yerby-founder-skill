@@ -1,5 +1,7 @@
 # The offer: yerby
 
+> **Superseded 2026-12-03:** the cost check in section 3 used the old model. Current numbers are in `cfo.md` (blended 18.80 a can, year 1 +49,200). Free tasting cans are not costed there: 24 CZK each.
+
 Method: the Offers lens (`founder-board/lenses.md`, a summary of a published framework). Inputs: `panel/results.md` (100 simulated buyers), `competitors.md`, `numbers.json` / `cfo.md`, `pricing.md`, `board.md`. All amounts are in CZK. **ESTIMATE** marks numbers that are not quotes.
 
 Your decisions in this run: **no money-back guarantee**, and **sugar is no more than 4 g per can**. Print the exact figure from your nutrition declaration.

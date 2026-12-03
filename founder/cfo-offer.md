@@ -1,5 +1,7 @@
 # Unit economics: yerby First Run 12 offer (649 CZK / 12-pack, all amounts CZK)
 
+> **Superseded 2026-12-03:** this costing (and `numbers-offer.json`) used the old per-can estimates. The current model is `cfo.md`: 60% D2C at 55 / 40% cafés at 31, 18.80 a can blended, year 1 +49,200.
+
 Every number below comes from the input file. Nothing is looked up or guessed.
 
 ## One can
